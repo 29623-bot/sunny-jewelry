@@ -1,0 +1,12 @@
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.env
+sunny_jewelry.db
+static/uploads/slips/*
+!static/uploads/slips/.gitkeep
+static/uploads/products/*
+!static/uploads/products/.gitkeep
+.DS_Store
+Thumbs.db

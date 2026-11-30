@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: sunny-jewelry
+    runtime: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn app:app --bind 0.0.0.0:$PORT --workers 2
+    envVars:
+      - key: SUNNY_SECRET_KEY
+        generateValue: true
+      - key: DATABASE_PATH
+        value: /opt/render/project/src/sunny_jewelry.db
